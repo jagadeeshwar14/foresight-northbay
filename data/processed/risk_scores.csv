@@ -1,0 +1,201 @@
+sku_id,on_hand_units,on_order_units,lead_time_days,forecast_demand_lead_time,forecast_demand_horizon,stockout_risk,overstock_risk,units_short,excess_units,category,subcategory,unit_cost,list_price,revenue_at_risk,capital_locked,quadrant,recommended_action,rupee_at_stake
+SKU-0088,1506.0,0.0,7.0,4.6,39.2,0.0,1.0,0.0,1466.8,Small Appliances,Toasters,4368.7,11277.77,0.0,6408009.16,Markdown / Clear,Promote or discount to free up capital.,6408009.16
+SKU-0049,1231.0,0.0,8.0,12.2,51.6,0.0,1.0,0.0,1179.4,Furnishings,Chairs,4221.34,6605.93,0.0,4978648.4,Markdown / Clear,Promote or discount to free up capital.,4978648.4
+SKU-0084,1217.0,0.0,26.0,34.2,70.6,0.0,1.0,0.0,1146.4,Small Appliances,Toasters,4140.42,8930.88,0.0,4746577.49,Markdown / Clear,Promote or discount to free up capital.,4746577.49
+SKU-0189,1252.0,0.0,8.0,17.4,73.4,0.0,1.0,0.0,1178.6,Bedding,Sheets,3856.83,7697.08,0.0,4545659.84,Markdown / Clear,Promote or discount to free up capital.,4545659.84
+SKU-0059,868.0,0.0,9.0,3.3,12.7,0.0,1.0,0.0,855.3,Decor,Candles,4496.11,9886.14,0.0,3845522.88,Markdown / Clear,Promote or discount to free up capital.,3845522.88
+SKU-0017,955.0,0.0,23.0,8.4,16.0,0.0,1.0,0.0,939.0,Decor,Candles,3876.27,8955.05,0.0,3639817.53,Markdown / Clear,Promote or discount to free up capital.,3639817.53
+SKU-0126,1168.0,0.0,14.0,18.2,75.7,0.0,1.0,0.0,1092.3,Lighting,Floor Lamps,2798.02,5867.97,0.0,3056277.25,Markdown / Clear,Promote or discount to free up capital.,3056277.25
+SKU-0051,1118.0,0.0,8.0,4.4,19.7,0.0,1.0,0.0,1098.3,Bedding,Sheets,2640.07,5172.38,0.0,2899588.88,Markdown / Clear,Promote or discount to free up capital.,2899588.88
+SKU-0019,20.0,735.0,26.0,1412.2,2718.4,0.465,0.0,657.2,0.0,Decor,Mirrors,2706.25,4342.75,2854055.3,0.0,Healthy,No action needed; leave as is.,2854055.3
+SKU-0111,59.0,735.0,16.0,1276.9,3200.4,0.378,0.0,482.9,0.0,Decor,Wall Art,3845.04,5404.93,2610040.7,0.0,Healthy,No action needed; leave as is.,2610040.7
+SKU-0170,1180.0,0.0,21.0,6.1,17.9,0.0,1.0,0.0,1162.1,Furnishings,Sofas,1883.5,4875.38,0.0,2188815.35,Markdown / Clear,Promote or discount to free up capital.,2188815.35
+SKU-0180,636.0,0.0,16.0,5.5,18.3,0.0,1.0,0.0,617.7,Bedding,Pillows,3431.08,8178.91,0.0,2119378.12,Markdown / Clear,Promote or discount to free up capital.,2119378.12
+SKU-0080,1324.0,0.0,11.0,11.3,42.3,0.0,1.0,0.0,1281.7,Lighting,String Lights,1420.46,2824.21,0.0,1820603.58,Markdown / Clear,Promote or discount to free up capital.,1820603.58
+SKU-0044,252.0,0.0,25.0,485.8,995.9,0.481,0.0,233.8,0.0,Furnishings,Tables,3880.44,7587.65,1773992.57,0.0,Healthy,No action needed; leave as is.,1773992.57
+SKU-0141,0.0,252.0,22.0,759.9,1526.4,0.668,0.0,507.9,0.0,Lighting,Table Lamps,2189.1,3466.34,1760554.09,0.0,Reorder Now,Raise a replenishment order before stock runs out.,1760554.09
+SKU-0135,0.0,252.0,24.0,507.5,1017.1,0.503,0.0,255.5,0.0,Lighting,String Lights,3832.18,6190.47,1581665.08,0.0,Reorder Now,Raise a replenishment order before stock runs out.,1581665.08
+SKU-0087,506.0,0.0,17.0,23.7,64.2,0.0,1.0,0.0,441.8,Lighting,Floor Lamps,3551.72,8666.77,0.0,1569149.9,Markdown / Clear,Promote or discount to free up capital.,1569149.9
+SKU-0195,966.0,0.0,8.0,21.2,90.2,0.0,1.0,0.0,875.8,Bedding,Pillows,1788.79,3832.41,0.0,1566622.28,Markdown / Clear,Promote or discount to free up capital.,1566622.28
+SKU-0078,0.0,252.0,22.0,408.8,854.2,0.384,0.0,156.8,0.0,Kitchen & Dining,Storage,3799.95,9835.74,1542244.03,0.0,Healthy,No action needed; leave as is.,1542244.03
+SKU-0071,1073.0,0.0,15.0,23.4,63.9,0.0,1.0,0.0,1009.1,Bedding,Pillows,1525.53,3577.24,0.0,1539412.32,Markdown / Clear,Promote or discount to free up capital.,1539412.32
+SKU-0086,0.0,252.0,16.0,405.7,1072.5,0.379,0.0,153.7,0.0,Decor,Wall Art,4420.86,9480.22,1457109.81,0.0,Healthy,No action needed; leave as is.,1457109.81
+SKU-0002,820.0,0.0,20.0,4.5,13.4,0.0,1.0,0.0,806.6,Kitchen & Dining,Dinnerware,1762.97,4428.79,0.0,1422011.6,Markdown / Clear,Promote or discount to free up capital.,1422011.6
+SKU-0055,252.0,0.0,24.0,385.3,802.6,0.346,0.0,133.3,0.0,Decor,Wall Art,4222.21,9864.61,1314952.51,0.0,Healthy,No action needed; leave as is.,1314952.51
+SKU-0168,471.0,0.0,8.0,853.4,3215.6,0.448,0.0,382.4,0.0,Furnishings,Chairs,1269.92,2924.37,1118279.09,0.0,Healthy,No action needed; leave as is.,1118279.09
+SKU-0172,252.0,0.0,21.0,448.5,1170.2,0.438,0.0,196.5,0.0,Bedding,Comforters,2613.93,5387.55,1058653.58,0.0,Healthy,No action needed; leave as is.,1058653.58
+SKU-0160,1203.0,0.0,25.0,27.8,52.5,0.0,1.0,0.0,1150.5,Lighting,Table Lamps,750.29,1762.35,0.0,863208.64,Markdown / Clear,Promote or discount to free up capital.,863208.64
+SKU-0045,0.0,252.0,24.0,506.5,1032.1,0.502,0.0,254.5,0.0,Decor,Wall Art,1963.47,3296.83,839043.24,0.0,Reorder Now,Raise a replenishment order before stock runs out.,839043.24
+SKU-0029,735.0,0.0,18.0,969.7,2483.9,0.242,0.0,234.7,0.0,Bedding,Comforters,1499.91,3499.12,821243.46,0.0,Healthy,No action needed; leave as is.,821243.46
+SKU-0145,730.0,735.0,24.0,1612.1,3232.6,0.091,0.0,147.1,0.0,Kitchen & Dining,Storage,2758.67,5427.24,798347.0,0.0,Healthy,No action needed; leave as is.,798347.0
+SKU-0046,89.0,252.0,23.0,548.3,1066.6,0.378,0.0,207.3,0.0,Decor,Vases,1441.41,3659.21,758554.23,0.0,Healthy,No action needed; leave as is.,758554.23
+SKU-0193,798.0,0.0,20.0,992.3,2666.1,0.196,0.0,194.3,0.0,Lighting,String Lights,1759.43,3344.93,649919.9,0.0,Healthy,No action needed; leave as is.,649919.9
+SKU-0124,1059.0,0.0,8.0,19.2,76.1,0.0,1.0,0.0,982.9,Kitchen & Dining,Dinnerware,605.08,1503.48,0.0,594733.13,Markdown / Clear,Promote or discount to free up capital.,594733.13
+SKU-0103,1074.0,0.0,20.0,28.2,79.5,0.0,1.0,0.0,994.5,Kitchen & Dining,Dinnerware,593.24,1295.34,0.0,589977.18,Markdown / Clear,Promote or discount to free up capital.,589977.18
+SKU-0152,96.0,252.0,22.0,412.4,849.1,0.156,0.0,64.4,0.0,Furnishings,Tables,4295.21,9157.7,589755.88,0.0,Healthy,No action needed; leave as is.,589755.88
+SKU-0052,63.0,0.0,25.0,153.3,319.1,0.589,0.0,90.3,0.0,Kitchen & Dining,Dinnerware,4200.88,6484.82,585579.25,0.0,Reorder Now,Raise a replenishment order before stock runs out.,585579.25
+SKU-0003,1393.0,0.0,14.0,14.8,68.2,0.0,1.0,0.0,1324.8,Small Appliances,Toasters,427.61,1023.34,0.0,566497.73,Markdown / Clear,Promote or discount to free up capital.,566497.73
+SKU-0147,27.0,252.0,23.0,425.1,837.7,0.344,0.0,146.1,0.0,Lighting,Floor Lamps,1465.79,3718.77,543312.3,0.0,Healthy,No action needed; leave as is.,543312.3
+SKU-0015,209.0,0.0,20.0,18.3,47.2,0.0,1.0,0.0,161.8,Furnishings,Chairs,3193.73,5490.16,0.0,516745.51,Markdown / Clear,Promote or discount to free up capital.,516745.51
+SKU-0100,42.0,252.0,27.0,366.2,737.0,0.197,0.0,72.2,0.0,Decor,Candles,3379.08,7126.12,514505.86,0.0,Healthy,No action needed; leave as is.,514505.86
+SKU-0149,252.0,0.0,26.0,726.8,1443.1,0.653,0.0,474.8,0.0,Decor,Mirrors,697.26,1052.91,499921.67,0.0,Reorder Now,Raise a replenishment order before stock runs out.,499921.67
+SKU-0077,243.0,252.0,25.0,700.1,1365.5,0.293,0.0,205.1,0.0,Decor,Candles,1059.4,2150.69,441106.52,0.0,Healthy,No action needed; leave as is.,441106.52
+SKU-0075,107.0,252.0,27.0,514.3,1002.3,0.302,0.0,155.3,0.0,Furnishings,Chairs,1769.34,2803.23,435341.62,0.0,Healthy,No action needed; leave as is.,435341.62
+SKU-0200,266.0,0.0,10.0,334.6,1414.6,0.205,0.0,68.6,0.0,Furnishings,Sofas,2476.81,6189.29,424585.29,0.0,Healthy,No action needed; leave as is.,424585.29
+SKU-0097,489.0,735.0,26.0,1310.8,2638.8,0.066,0.0,86.8,0.0,Lighting,String Lights,1856.81,4638.98,402663.46,0.0,Healthy,No action needed; leave as is.,402663.46
+SKU-0091,146.0,0.0,8.0,298.2,1179.8,0.51,0.0,152.2,0.0,Lighting,Floor Lamps,1771.26,2583.27,393173.69,0.0,Reorder Now,Raise a replenishment order before stock runs out.,393173.69
+SKU-0131,170.0,0.0,23.0,44.4,82.1,0.0,1.0,0.0,87.9,Kitchen & Dining,Cookware,4432.87,11431.66,0.0,389649.27,Markdown / Clear,Promote or discount to free up capital.,389649.27
+SKU-0139,0.0,63.0,24.0,250.0,519.7,0.748,0.0,187.0,0.0,Lighting,Table Lamps,1053.57,1795.1,335683.7,0.0,Reorder Now,Raise a replenishment order before stock runs out.,335683.7
+SKU-0098,1002.0,0.0,26.0,1731.4,3425.9,0.421,0.0,729.4,0.0,Decor,Wall Art,226.86,441.0,321665.4,0.0,Healthy,No action needed; leave as is.,321665.4
+SKU-0016,235.0,735.0,15.0,1171.6,3075.9,0.172,0.0,201.6,0.0,Bedding,Comforters,569.3,1413.64,284989.82,0.0,Healthy,No action needed; leave as is.,284989.82
+SKU-0120,0.0,252.0,26.0,283.4,594.0,0.111,0.0,31.4,0.0,Bedding,Pillows,3449.14,8899.13,279432.68,0.0,Healthy,No action needed; leave as is.,279432.68
+SKU-0035,0.0,252.0,25.0,294.1,606.4,0.143,0.0,42.1,0.0,Furnishings,Chairs,3616.15,6072.13,255636.67,0.0,Healthy,No action needed; leave as is.,255636.67
+SKU-0060,353.0,0.0,17.0,487.0,1308.3,0.275,0.0,134.0,0.0,Lighting,String Lights,772.15,1800.75,241300.5,0.0,Healthy,No action needed; leave as is.,241300.5
+SKU-0083,0.0,252.0,18.0,288.8,787.8,0.127,0.0,36.8,0.0,Kitchen & Dining,Dinnerware,2703.99,6544.55,240839.44,0.0,Healthy,No action needed; leave as is.,240839.44
+SKU-0132,0.0,252.0,25.0,416.3,851.8,0.395,0.0,164.3,0.0,Furnishings,Tables,571.85,1380.99,226896.66,0.0,Healthy,No action needed; leave as is.,226896.66
+SKU-0013,63.0,0.0,16.0,118.3,327.2,0.467,0.0,55.3,0.0,Furnishings,Sofas,2159.17,3440.69,190270.16,0.0,Healthy,No action needed; leave as is.,190270.16
+SKU-0151,407.0,0.0,24.0,550.3,1084.8,0.26,0.0,143.3,0.0,Bedding,Sheets,753.15,1310.65,187816.14,0.0,Healthy,No action needed; leave as is.,187816.14
+SKU-0072,78.0,0.0,10.0,99.3,411.4,0.215,0.0,21.3,0.0,Bedding,Pillows,3354.67,8264.85,176041.31,0.0,Healthy,No action needed; leave as is.,176041.31
+SKU-0012,0.0,63.0,19.0,93.0,249.4,0.323,0.0,30.0,0.0,Bedding,Sheets,3039.76,5738.05,172141.5,0.0,Healthy,No action needed; leave as is.,172141.5
+SKU-0177,91.0,252.0,24.0,520.2,1050.3,0.341,0.0,177.2,0.0,Furnishings,Sofas,581.33,958.25,169801.9,0.0,Healthy,No action needed; leave as is.,169801.9
+SKU-0142,63.0,0.0,9.0,87.9,380.1,0.283,0.0,24.9,0.0,Furnishings,Tables,2858.78,6578.07,163793.94,0.0,Healthy,No action needed; leave as is.,163793.94
+SKU-0175,0.0,252.0,24.0,296.4,620.8,0.15,0.0,44.4,0.0,Bedding,Comforters,1073.41,2654.99,117881.56,0.0,Healthy,No action needed; leave as is.,117881.56
+SKU-0010,0.0,63.0,25.0,87.2,169.9,0.278,0.0,24.2,0.0,Kitchen & Dining,Dinnerware,2582.55,4557.53,110292.23,0.0,Healthy,No action needed; leave as is.,110292.23
+SKU-0153,0.0,63.0,19.0,79.6,216.7,0.209,0.0,16.6,0.0,Decor,Mirrors,3131.61,4471.54,74227.56,0.0,Healthy,No action needed; leave as is.,74227.56
+SKU-0114,71.0,252.0,24.0,467.8,979.4,0.31,0.0,144.8,0.0,Decor,Mirrors,279.78,508.02,73561.3,0.0,Healthy,No action needed; leave as is.,73561.3
+SKU-0094,44.0,63.0,20.0,117.3,319.5,0.088,0.0,10.3,0.0,Lighting,Floor Lamps,3859.6,7015.35,72258.11,0.0,Healthy,No action needed; leave as is.,72258.11
+SKU-0101,11.0,63.0,27.0,84.3,173.6,0.122,0.0,10.3,0.0,Decor,Vases,3953.27,6878.28,70846.28,0.0,Healthy,No action needed; leave as is.,70846.28
+SKU-0157,15.0,63.0,26.0,100.0,196.1,0.22,0.0,22.0,0.0,Decor,Vases,1933.42,3214.56,70720.32,0.0,Healthy,No action needed; leave as is.,70720.32
+SKU-0020,21.0,63.0,22.0,91.9,182.5,0.086,0.0,7.9,0.0,Decor,Mirrors,4319.73,8547.73,67527.07,0.0,Healthy,No action needed; leave as is.,67527.07
+SKU-0053,148.0,252.0,19.0,412.1,1076.9,0.029,0.0,12.1,0.0,Bedding,Comforters,3069.86,5526.87,66875.13,0.0,Healthy,No action needed; leave as is.,66875.13
+SKU-0096,12.0,63.0,23.0,96.9,188.5,0.226,0.0,21.9,0.0,Bedding,Pillows,1439.17,2719.36,59553.98,0.0,Healthy,No action needed; leave as is.,59553.98
+SKU-0066,790.0,0.0,17.0,797.0,2061.7,0.009,0.0,7.0,0.0,Furnishings,Chairs,3560.75,7704.36,53930.52,0.0,Healthy,No action needed; leave as is.,53930.52
+SKU-0056,46.0,0.0,9.0,74.5,313.8,0.383,0.0,28.5,0.0,Lighting,Table Lamps,665.38,1610.65,45903.52,0.0,Healthy,No action needed; leave as is.,45903.52
+SKU-0130,42.0,63.0,23.0,117.4,239.9,0.106,0.0,12.4,0.0,Small Appliances,Kettles,2305.45,3533.86,43819.86,0.0,Healthy,No action needed; leave as is.,43819.86
+SKU-0068,252.0,0.0,9.0,290.5,1209.7,0.133,0.0,38.5,0.0,Small Appliances,Blenders,668.6,1043.63,40179.76,0.0,Healthy,No action needed; leave as is.,40179.76
+SKU-0178,344.0,0.0,21.0,358.6,954.0,0.041,0.0,14.6,0.0,Furnishings,Chairs,1719.3,2521.05,36807.33,0.0,Healthy,No action needed; leave as is.,36807.33
+SKU-0166,76.0,0.0,10.0,83.4,350.7,0.089,0.0,7.4,0.0,Furnishings,Chairs,2047.98,4770.87,35304.44,0.0,Healthy,No action needed; leave as is.,35304.44
+SKU-0179,63.0,0.0,23.0,66.8,132.8,0.057,0.0,3.8,0.0,Bedding,Pillows,4194.05,6374.11,24221.62,0.0,Healthy,No action needed; leave as is.,24221.62
+SKU-0146,154.0,252.0,16.0,439.8,1149.3,0.077,0.0,33.8,0.0,Furnishings,Sofas,325.1,630.55,21312.59,0.0,Healthy,No action needed; leave as is.,21312.59
+SKU-0156,14.0,63.0,27.0,79.9,165.1,0.036,0.0,2.9,0.0,Kitchen & Dining,Storage,2240.64,4364.19,12656.15,0.0,Healthy,No action needed; leave as is.,12656.15
+SKU-0116,362.0,0.0,25.0,363.9,747.7,0.005,0.0,1.9,0.0,Furnishings,Tables,2356.72,6104.21,11598.0,0.0,Healthy,No action needed; leave as is.,11598.0
+SKU-0169,40.0,63.0,22.0,107.6,215.8,0.043,0.0,4.6,0.0,Small Appliances,Kettles,1056.45,2431.72,11185.91,0.0,Healthy,No action needed; leave as is.,11185.91
+SKU-0125,272.0,252.0,19.0,538.3,1385.6,0.027,0.0,14.3,0.0,Furnishings,Sofas,250.66,645.47,9230.22,0.0,Healthy,No action needed; leave as is.,9230.22
+SKU-0057,78.0,252.0,9.0,183.9,749.0,0.0,0.0,0.0,0.0,Bedding,Sheets,2126.28,5082.83,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0043,197.0,252.0,16.0,320.6,871.1,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,3638.81,8497.98,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0041,64.0,252.0,19.0,114.9,322.5,0.0,0.0,0.0,0.0,Furnishings,Chairs,1234.84,2575.23,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0058,248.0,252.0,20.0,271.5,734.5,0.0,0.0,0.0,0.0,Small Appliances,Kettles,3548.63,5439.01,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0042,82.0,252.0,17.0,239.7,671.8,0.0,0.0,0.0,0.0,Decor,Candles,3775.54,5521.18,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0064,252.0,0.0,8.0,141.6,574.7,0.0,0.0,0.0,0.0,Furnishings,Tables,1327.8,2990.05,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0069,33.0,63.0,13.0,77.7,317.6,0.0,0.0,0.0,0.0,Small Appliances,Blenders,1941.38,3670.26,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0070,124.0,252.0,15.0,305.8,810.1,0.0,0.0,0.0,0.0,Decor,Candles,2212.48,3696.42,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0065,63.0,0.0,14.0,37.7,159.7,0.0,0.0,0.0,0.0,Furnishings,Sofas,3996.03,8997.04,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0067,267.0,0.0,14.0,221.0,868.7,0.0,0.0,0.0,0.0,Lighting,Floor Lamps,3194.03,6960.05,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0061,167.0,252.0,26.0,345.5,703.0,0.0,0.0,0.0,0.0,Bedding,Comforters,374.71,797.05,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0062,63.0,0.0,14.0,53.4,216.0,0.0,0.0,0.0,0.0,Kitchen & Dining,Cookware,4185.91,9738.65,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0063,261.0,735.0,25.0,590.1,1181.4,0.0,0.0,0.0,0.0,Furnishings,Chairs,2344.71,5379.29,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0026,735.0,0.0,9.0,575.5,2238.3,0.0,0.0,0.0,0.0,Furnishings,Sofas,4028.8,9259.51,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0032,290.0,252.0,16.0,171.2,455.2,0.0,0.0,0.0,0.0,Furnishings,Chairs,1459.13,2898.27,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0033,252.0,0.0,20.0,129.5,345.7,0.0,0.0,0.0,0.0,Decor,Candles,2565.11,5542.61,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0034,45.0,0.0,10.0,16.7,66.7,0.0,0.0,0.0,0.0,Decor,Wall Art,4208.65,9954.44,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0036,37.0,63.0,21.0,37.7,102.4,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,1777.7,3397.29,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0037,181.0,252.0,17.0,158.2,438.0,0.0,0.0,0.0,0.0,Small Appliances,Toasters,3395.16,8080.08,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0038,117.0,252.0,21.0,240.1,661.0,0.0,0.0,0.0,0.0,Bedding,Pillows,1499.96,2358.91,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0039,337.0,0.0,12.0,251.4,965.8,0.0,0.0,0.0,0.0,Decor,Mirrors,241.99,354.87,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0040,248.0,252.0,19.0,158.4,436.6,0.0,0.0,0.0,0.0,Bedding,Pillows,1533.26,3074.85,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0018,46.0,63.0,14.0,54.8,201.3,0.0,0.0,0.0,0.0,Bedding,Sheets,517.33,982.39,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0009,25.0,63.0,17.0,75.2,207.7,0.0,0.0,0.0,0.0,Small Appliances,Toasters,648.21,1427.41,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0022,12.0,63.0,10.0,51.3,208.7,0.0,0.0,0.0,0.0,Small Appliances,Blenders,3744.37,9268.79,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0021,509.0,735.0,20.0,1048.7,2780.8,0.0,0.0,0.0,0.0,Small Appliances,Blenders,2637.02,5190.15,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0011,169.0,252.0,15.0,245.7,683.4,0.0,0.0,0.0,0.0,Furnishings,Sofas,1167.64,1716.39,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0014,84.0,252.0,8.0,291.8,1164.0,0.0,0.0,0.0,0.0,Bedding,Pillows,1461.58,3151.66,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0024,260.0,0.0,23.0,250.5,515.8,0.0,0.0,0.0,0.0,Lighting,String Lights,2563.61,4730.13,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0008,0.0,63.0,26.0,37.7,77.0,0.0,0.0,0.0,0.0,Furnishings,Tables,3573.12,7853.08,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0005,0.0,252.0,13.0,147.4,587.4,0.0,0.0,0.0,0.0,Furnishings,Tables,4358.67,7806.34,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0006,37.0,252.0,14.0,168.7,672.0,0.0,0.0,0.0,0.0,Furnishings,Chairs,1137.06,2505.83,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0001,46.0,63.0,14.0,49.2,201.5,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,3183.55,4816.75,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0004,472.0,0.0,25.0,232.0,550.6,0.0,0.0,0.0,0.0,Decor,Wall Art,3535.97,5776.24,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0007,77.0,0.0,14.0,51.0,199.4,0.0,0.0,0.0,0.0,Bedding,Sheets,3650.72,6808.5,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0047,42.0,63.0,23.0,46.5,89.7,0.0,0.0,0.0,0.0,Decor,Vases,2988.75,7069.2,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0050,34.0,63.0,25.0,89.5,178.0,0.0,0.0,0.0,0.0,Bedding,Pillows,4265.22,7268.19,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0054,160.0,252.0,16.0,235.0,644.8,0.0,0.0,0.0,0.0,Decor,Candles,835.61,1318.04,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0048,233.0,252.0,19.0,397.1,1041.2,0.0,0.0,0.0,0.0,Decor,Wall Art,3172.37,7717.94,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0023,55.0,63.0,17.0,48.5,127.1,0.0,0.0,0.0,0.0,Furnishings,Chairs,3018.49,6859.2,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0027,47.0,252.0,9.0,140.2,595.6,0.0,0.0,0.0,0.0,Small Appliances,Toasters,3028.23,5597.35,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0025,88.0,0.0,21.0,82.0,223.7,0.0,0.0,0.0,0.0,Decor,Wall Art,2390.5,4080.96,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0028,258.0,0.0,12.0,154.8,594.9,0.0,0.0,0.0,0.0,Decor,Wall Art,684.0,1639.78,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0030,0.0,252.0,21.0,213.4,591.4,0.0,0.0,0.0,0.0,Furnishings,Tables,723.43,1601.09,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0031,95.0,252.0,11.0,262.7,1045.6,0.0,0.0,0.0,0.0,Bedding,Comforters,3647.94,8238.83,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0092,98.0,252.0,11.0,142.7,574.6,0.0,0.0,0.0,0.0,Bedding,Pillows,3366.53,7948.53,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0104,70.0,0.0,12.0,32.1,138.6,0.0,0.0,0.0,0.0,Small Appliances,Kettles,598.06,866.77,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0102,0.0,735.0,20.0,713.5,1945.7,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,4476.95,9891.9,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0099,43.0,63.0,24.0,51.7,106.7,0.0,0.0,0.0,0.0,Small Appliances,Blenders,2502.73,4358.38,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0089,126.0,252.0,8.0,158.3,687.3,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,328.12,765.44,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0076,106.0,0.0,18.0,65.4,170.9,0.0,0.0,0.0,0.0,Decor,Mirrors,3508.66,6221.39,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0085,94.0,735.0,11.0,747.7,2904.6,0.0,0.0,0.0,0.0,Furnishings,Sofas,2099.7,3714.46,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0082,97.0,0.0,24.0,78.8,164.0,0.0,0.0,0.0,0.0,Furnishings,Tables,1622.29,3915.19,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0081,280.0,0.0,20.0,212.1,600.4,0.0,0.0,0.0,0.0,Furnishings,Sofas,2923.51,6370.27,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0136,39.0,0.0,8.0,33.9,140.1,0.0,0.0,0.0,0.0,Decor,Candles,3954.4,7146.34,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0134,290.0,0.0,8.0,171.4,726.4,0.0,0.0,0.0,0.0,Decor,Candles,3509.74,5784.67,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0133,781.0,0.0,12.0,699.2,2741.2,0.0,0.0,0.0,0.0,Furnishings,Sofas,3855.91,8101.55,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0129,252.0,0.0,7.0,123.5,1017.6,0.0,0.0,0.0,0.0,Decor,Vases,2420.75,4749.75,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0123,169.0,252.0,16.0,249.1,682.9,0.0,0.0,0.0,0.0,Furnishings,Chairs,3970.89,7365.46,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0122,436.0,0.0,22.0,219.1,461.8,0.0,0.0,0.0,0.0,Bedding,Pillows,926.22,1518.49,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0127,45.0,63.0,15.0,66.8,180.1,0.0,0.0,0.0,0.0,Lighting,Floor Lamps,1790.85,3354.13,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0128,991.0,0.0,12.0,753.3,3093.2,0.0,0.0,0.0,0.0,Bedding,Sheets,1209.65,1837.11,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0121,0.0,63.0,24.0,61.9,124.4,0.0,0.0,0.0,0.0,Furnishings,Sofas,1924.63,2911.75,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0110,186.0,0.0,7.0,62.8,492.7,0.0,0.0,0.0,0.0,Furnishings,Sofas,969.2,1393.26,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0109,185.0,0.0,13.0,113.4,463.2,0.0,0.0,0.0,0.0,Decor,Wall Art,2154.35,4855.62,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0113,212.0,252.0,16.0,178.1,502.8,0.0,0.0,0.0,0.0,Lighting,Table Lamps,1535.04,3621.25,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0115,347.0,0.0,18.0,144.0,388.5,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,1529.62,3775.14,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0117,84.0,252.0,22.0,262.6,538.0,0.0,0.0,0.0,0.0,Lighting,Floor Lamps,4053.26,9956.66,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0118,207.0,252.0,13.0,189.2,788.6,0.0,0.0,0.0,0.0,Decor,Mirrors,1432.19,3145.58,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0119,168.0,252.0,21.0,306.9,854.3,0.0,0.0,0.0,0.0,Bedding,Sheets,1253.44,2673.49,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0106,0.0,252.0,17.0,198.4,551.9,0.0,0.0,0.0,0.0,Bedding,Pillows,1864.45,3542.33,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0107,89.0,252.0,8.0,211.2,903.5,0.0,0.0,0.0,0.0,Kitchen & Dining,Cookware,2279.33,4102.14,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0105,79.0,63.0,24.0,44.1,88.8,0.0,0.0,0.0,0.0,Small Appliances,Kettles,371.68,570.13,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0108,94.0,252.0,24.0,307.1,625.6,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,1204.8,2380.49,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0112,181.0,0.0,8.0,175.9,724.3,0.0,0.0,0.0,0.0,Furnishings,Tables,1256.05,3143.33,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0074,82.0,252.0,7.0,123.7,1001.6,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,1603.47,2577.73,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0073,193.0,252.0,13.0,188.3,739.6,0.0,0.0,0.0,0.0,Small Appliances,Kettles,3792.61,7558.56,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0079,186.0,252.0,11.0,213.0,877.3,0.0,0.0,0.0,0.0,Decor,Vases,2036.94,3998.9,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0095,359.0,0.0,16.0,335.6,927.9,0.0,0.0,0.0,0.0,Bedding,Pillows,4006.53,6511.06,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0093,0.0,252.0,11.0,117.8,480.8,0.0,0.0,0.0,0.0,Bedding,Sheets,2388.64,5285.45,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0090,378.0,0.0,15.0,253.5,681.8,0.0,0.0,0.0,0.0,Small Appliances,Kettles,3602.52,5410.2,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0137,415.0,0.0,18.0,293.5,788.2,0.0,0.0,0.0,0.0,Decor,Vases,4012.75,9361.07,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0150,48.0,252.0,13.0,110.4,465.4,0.0,0.0,0.0,0.0,Bedding,Sheets,1010.47,2358.22,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0148,0.0,63.0,14.0,49.4,188.7,0.0,0.0,0.0,0.0,Decor,Candles,2363.86,5882.47,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0143,77.0,0.0,13.0,61.3,231.4,0.0,0.0,0.0,0.0,Lighting,Floor Lamps,160.04,414.83,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0144,71.0,63.0,22.0,45.4,93.9,0.0,0.0,0.0,0.0,Small Appliances,Blenders,2900.43,5428.19,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0167,0.0,735.0,12.0,652.6,2596.5,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,3894.48,9299.04,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0165,735.0,0.0,8.0,414.7,1586.9,0.0,0.0,0.0,0.0,Small Appliances,Kettles,3973.95,6021.78,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0163,252.0,0.0,9.0,122.1,503.3,0.0,0.0,0.0,0.0,Lighting,Table Lamps,1997.78,2920.16,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0164,185.0,252.0,18.0,327.7,853.1,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,1962.5,3504.74,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0162,113.0,252.0,12.0,268.7,1010.6,0.0,0.0,0.0,0.0,Bedding,Comforters,4497.49,9083.81,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0161,40.0,0.0,7.0,20.1,155.9,0.0,0.0,0.0,0.0,Bedding,Pillows,917.15,1750.1,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0158,120.0,252.0,12.0,298.5,1235.3,0.0,0.0,0.0,0.0,Furnishings,Chairs,3619.17,8711.37,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0159,174.0,252.0,14.0,184.4,801.1,0.0,0.0,0.0,0.0,Furnishings,Sofas,987.77,1565.37,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0154,267.0,0.0,14.0,170.2,718.5,0.0,0.0,0.0,0.0,Bedding,Pillows,3864.83,6905.13,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0155,280.0,735.0,10.0,429.0,1675.5,0.0,0.0,0.0,0.0,Bedding,Comforters,4120.12,10335.94,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0138,27.0,63.0,9.0,24.3,92.3,0.0,0.0,0.0,0.0,Small Appliances,Toasters,723.13,1121.43,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0140,85.0,252.0,12.0,91.4,390.5,0.0,0.0,0.0,0.0,Lighting,Table Lamps,2172.81,4086.06,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0176,252.0,0.0,13.0,164.5,669.0,0.0,0.0,0.0,0.0,Lighting,Table Lamps,4219.61,6208.67,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0174,279.0,0.0,7.0,80.5,595.4,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,1327.53,2689.98,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0173,260.0,0.0,8.0,175.1,699.6,0.0,0.0,0.0,0.0,Furnishings,Chairs,2264.94,3878.08,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0171,64.0,63.0,20.0,58.8,162.0,0.0,0.0,0.0,0.0,Small Appliances,Blenders,4393.84,10753.62,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0184,247.0,252.0,17.0,249.9,654.9,0.0,0.0,0.0,0.0,Decor,Vases,4181.45,10534.48,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0183,92.0,252.0,8.0,192.3,787.2,0.0,0.0,0.0,0.0,Furnishings,Chairs,599.28,1461.87,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0182,212.0,0.0,13.0,186.2,764.9,0.0,0.0,0.0,0.0,Lighting,Table Lamps,4373.35,8120.78,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0181,499.0,735.0,26.0,1158.0,2325.8,0.0,0.0,0.0,0.0,Furnishings,Sofas,4276.61,8947.67,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0188,121.0,252.0,18.0,317.5,878.3,0.0,0.0,0.0,0.0,Lighting,String Lights,2668.55,3750.76,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0185,154.0,0.0,9.0,89.0,374.9,0.0,0.0,0.0,0.0,Small Appliances,Blenders,3015.58,6228.01,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0187,23.0,63.0,8.0,31.3,128.8,0.0,0.0,0.0,0.0,Kitchen & Dining,Dinnerware,4184.65,8858.37,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0186,164.0,252.0,27.0,308.0,632.4,0.0,0.0,0.0,0.0,Decor,Mirrors,3295.55,6152.52,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0192,0.0,252.0,19.0,151.9,401.6,0.0,0.0,0.0,0.0,Bedding,Comforters,589.81,1399.71,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0191,212.0,735.0,11.0,348.9,1343.9,0.0,0.0,0.0,0.0,Kitchen & Dining,Cookware,4349.56,11118.76,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0190,749.0,0.0,13.0,704.6,2766.9,0.0,0.0,0.0,0.0,Kitchen & Dining,Storage,1772.81,3684.06,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0194,178.0,252.0,26.0,299.7,632.7,0.0,0.0,0.0,0.0,Kitchen & Dining,Cookware,3953.35,5648.41,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0196,323.0,0.0,20.0,277.2,753.9,0.0,0.0,0.0,0.0,Small Appliances,Blenders,969.86,1758.33,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0197,176.0,252.0,14.0,159.5,662.2,0.0,0.0,0.0,0.0,Decor,Wall Art,501.2,1093.62,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0198,334.0,0.0,21.0,333.1,918.6,0.0,0.0,0.0,0.0,Small Appliances,Kettles,2475.51,6417.14,0.0,0.0,Healthy,No action needed; leave as is.,0.0
+SKU-0199,193.0,252.0,14.0,159.7,671.2,0.0,0.0,0.0,0.0,Bedding,Pillows,346.25,873.61,0.0,0.0,Healthy,No action needed; leave as is.,0.0
